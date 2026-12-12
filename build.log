@@ -1,0 +1,177 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling libc v0.2.191
+   Compiling objc2 v0.6.5
+   Compiling objc-sys v0.3.5
+   Compiling icu_properties_data v2.4.0
+   Compiling icu_normalizer_data v2.4.0
+   Compiling parking_lot_core v0.9.12
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/libc/a4693746c0fd35b5/out/rustcTfVDeY/symbols.o" "<3 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/libc/a4693746c0fd35b5/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/objc-sys/de5f5a54f55957df/out/rustcxeLn58/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/objc-sys/de5f5a54f55957df/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/parking_lot_core/da9507e60251656a/out/rustceQfXrO/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/parking_lot_core/da9507e60251656a/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/icu_normalizer_data/ed75d634e94dfdc0/out/rustcFLxp37/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/icu_normalizer_data/ed75d634e94dfdc0/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/quote/2f291812cb262881/out/rustcuoj8T1/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/quote/2f291812cb262881/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/objc2/865b05022488395e/out/rustcFLxp37/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/objc2/865b05022488395e/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/icu_properties_data/e994e1aeeedd975c/out/rustclAy1Mc/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/icu_properties_data/e994e1aeeedd975c/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "/Users/aggelosduzha/Documents/code/library/target/release/build/proc-macro2/bb8f27059a62e0a9/out/rustcSaoub0/symbols.o" "<2 object files omitted>" "<sysroot>/lib/rustlib/aarch64-apple-darwin/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-lSystem" "-lc" "-lm" "-arch" "arm64" "-mmacosx-version-min=11.0.0" "-o" "/Users/aggelosduzha/Documents/code/library/target/release/build/proc-macro2/bb8f27059a62e0a9/out/build_script_build" "-Wl,-dead_strip" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: ld: multiple errors: tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libc.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libm.tbd'; tapi error: malformed file
+          /Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.B.tbd:4:20: error: unknown architecture
+                             arm64e.x1-macos, arm64e.x1-maccatalyst ]
+                             ^~~~~~~~~~~~~~~
+           in '/Library/Developer/CommandLineTools/SDKs/MacOSX27.0.sdk/usr/lib/libSystem.tbd'
+          clang: error: linker command failed with exit code 1 (use -v to see invocation)
+          
+
+error: could not compile `quote` (build script) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `icu_normalizer_data` (build script) due to 1 previous error
+error: could not compile `parking_lot_core` (build script) due to 1 previous error
+error: could not compile `icu_properties_data` (build script) due to 1 previous error
+error: could not compile `libc` (build script) due to 1 previous error
+error: could not compile `objc-sys` (build script) due to 1 previous error
+error: could not compile `proc-macro2` (build script) due to 1 previous error
+error: could not compile `objc2` (build script) due to 1 previous error
